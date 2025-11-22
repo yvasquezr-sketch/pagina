@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yamaha - Página Oficial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <button id="menuBtn" class="menu-btn">☰</button>
+
+    <nav id="mobileNav" class="mobile-nav">
+        <h3>Menú</h3>
+        <a href="#inicio">Inicio</a>
+        <a href="#motos">Motos</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <hr>
+
+    
+    <div class="banner">
+        <h1>¡Bienvenido a Yamaha!</h1>
+        <p>Descubre nuestras motos y vive la adrenalina sobre dos ruedas.</p>
+    </div>
+    
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileNav = document.getElementById("mobileNav");
+
+        menuBtn.addEventListener("click", () => {
+            mobileNav.classList.toggle("open");
+        });
+    </script>
+
+    <h1>Yamaha</h1>
+    <p style="text-align: center;">
+        Bienvenido a la página Yamaha. Podrás encontrar las mejores motos y vivir 
+        las mejores experiencias en dos ruedas.
+    </p>
+
+   
+    <div class="motos-container" id="motos">
+
+        <div>
+            <h2>Deportivas</h2>
+            <img src="https://fulltimemotos.com.ar/wp-content/uploads/cuanto-cuesta-una-yamaha-r6-en-espana.webp" 
+                 alt="Moto deportiva Yamaha">
+        </div>
+
+        <div>
+            <h2>Naked</h2>
+            <img src="https://motofomo.com/wp-content/uploads/2023/10/2017-Yamaha-MT-09-silver-with-fluoro-wheels-1024x683.jpg" 
+                 alt="Moto Naked Yamaha">
+        </div>
+
+        <div>
+            <h2>Adventure</h2>
+            <img src="https://www.team-menduni.com/3122-vhc_defaut/moto-trail-xt1200ze-super-tenere-raid-edition-2019.jpg" 
+                 alt="Moto Adventure Yamaha">    
+        </div>
+
+    </div>
+
+    <section id="inicio">
+        <h1>Encuentra las mejores motos al mejor precio</h1>
+        <p>Contáctanos, tenemos buenos financiamientos para ti.</p>
+        <a href="#motos">Ver motos</a>
+    </section>
+
+</body>
+</html>
+
+
+
+
